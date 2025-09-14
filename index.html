@@ -1,0 +1,91 @@
+
+<head>
+  <title>Path@Penn — Course Search (Static)</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="device">
+
+    <header class="top">
+      <button class="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="tabs">
+        <button class="tab tab--active" aria-current="page">Search</button>
+        <button class="tab">Classes</button>
+      </nav>
+    </header>
+
+    <section class="content">
+
+
+      <div class="card school">
+<div class="school__left">
+  <img src="assets/image.png" alt="Penn Logo" class="logo" />
+  <div class="wordmark-bg" role="img" aria-label="Penn wordmark"></div>
+</div>
+
+        <div class="school__right">
+          <span class="pill pill--blue">Fall 2025</span>
+          <span class="pill pill--red">CIS</span>
+        </div>
+      </div>
+
+
+      <h2 class="h2">Find Courses</h2>
+
+      <div class="hint">Search by</div>
+      <div class="chips">
+        <span class="chip">5120</span>
+        <span class="chip">CIS512</span>
+        <span class="chip">CIS</span>
+        <span class="chip">Engineering</span>
+        <span class="chip">Wharton</span>
+        <span class="chip">SEAS</span>
+      </div>
+
+      <label class="field">
+        <input class="input" placeholder="Search" aria-label="Search courses" />
+        <span class="help" aria-hidden="true">?</span>
+      </label>
+
+
+      <section class="section" aria-labelledby="meeting-h">
+        <h3 id="meeting-h" class="h3">Meeting days and time</h3>
+
+        <div class="days" role="group" aria-label="Choose days (static)">
+          <label class="day"><input type="checkbox" disabled /><span>Mon</span></label>
+          <label class="day"><input type="checkbox" disabled /><span>Tue</span></label>
+          <label class="day"><input type="checkbox" disabled /><span>Wed</span></label>
+          <label class="day"><input type="checkbox" disabled /><span>Thu</span></label>
+          <label class="day"><input type="checkbox" disabled /><span>Fri</span></label>
+        </div>
+
+        <div class="time-readout" aria-live="polite">6:30 AM — 9:30 PM</div>
+
+   
+        <div class="range" role="img" aria-label="Preferred time range: 6:30 AM to 9:30 PM">
+          <div class="range__track">
+            <div class="range__fill"></div>
+            <div class="thumb thumb--left" aria-hidden="true"></div>
+            <div class="thumb thumb--right" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <button class="btn-filter" type="button">
+        <span class="icon-filter" aria-hidden="true"></span>
+        More Filters
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+
+     
+
+    </section>
+  </main>
+</body>
+</html>

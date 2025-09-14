@@ -1,0 +1,164 @@
+:root{
+ 
+    --penn-blue:#011F5B;
+    --penn-red:#990000;
+    --gray-900:#111827;
+    --gray-700:#374151;
+    --gray-600:#4B5563;
+    --gray-500:#6B7280;
+    --border:rgba(0,0,0,.12);
+    --muted:#F1F3F6;
+    --bg:#f2f3f5;
+    --white:#fff;
+  }
+  
+ 
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--gray-900);
+    font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  }
+  .logo {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+    border-radius: 12px;
+    background:#fff;
+  }
+  
+
+  .device{
+    width:390px;
+    min-height:844px;
+    margin:24px auto;
+    background:#fff;
+    border-radius:32px;
+    overflow:hidden;
+    border:1px solid rgba(0,0,0,.06);
+    box-shadow:0 10px 40px rgba(0,0,0,.12);
+  }
+  
+
+  .top{
+    position:relative;
+    border-bottom:1px solid var(--border);
+    background:#fff;
+  }
+  .burger{
+    position:absolute; left:14px; top:12px;
+    width:36px; height:36px; border-radius:10px;
+    border:1px solid var(--border); background:#fff;
+  }
+  .burger span{display:block;width:16px;height:2px;background:#1f2937;margin:6px auto}
+  
+  .tabs{display:flex; gap:20px; padding:18px 16px 8px 60px}
+  .tab{
+    background:transparent; border:0; padding:8px 0 10px; cursor:default;
+    color:var(--gray-700); font-weight:500;
+  }
+  .tab--active{
+    color:var(--penn-red);
+    border-bottom:2px solid var(--penn-red);
+  }
+  
+  .content{ padding:16px 16px 28px; }
+  
+
+  .card{ border:1px solid var(--border); border-radius:16px; padding:14px; background:#fff; }
+  .school{
+    display:flex; align-items:center; justify-content:space-between;
+    margin-top:10px; background:rgba(1,31,91,.04); border-color:rgba(1,31,91,.12);
+  }
+  .school__left{ display:flex; align-items:center; gap:12px; }
+
+  .shield{
+    width:56px; height:56px; border-radius:12px; background:#eef1f5;
+    background-image:url('https://upload.wikimedia.org/wikipedia/en/thumb/8/8e/University_of_Pennsylvania_shield.svg/120px-University_of_Pennsylvania_shield.svg.png');
+    background-size:cover; background-position:center;
+    box-shadow: inset 0 0 0 1px rgba(0,0,0,.05);
+  }
+  
+
+  .wordmark-bg{
+    width:150px; height:28px;
+    background:url('https://upload.wikimedia.org/wikipedia/commons/1/1c/University_of_Pennsylvania_wordmark.svg') center/contain no-repeat;
+  }
+  
+  .school__right{ display:flex; gap:10px; align-items:center; }
+  .pill{
+    display:inline-block; padding:4px 13px; border-radius:900px;
+    color:#fff; font-weight:600; font-size:14px; line-height:1;
+  }
+  .pill--blue{ background:var(--penn-blue); }
+  .pill--red{ background:var(--penn-red); }
+  
+
+  .h2{ font-size:20px; font-weight:600; margin:18px 0 8px; }
+  .h3{ font-size:16px; font-weight:600; margin:18px 0 10px; }
+  .hint{ color:var(--gray-500); font-size:14px; }
+  
+
+  .chips{ display:flex; flex-wrap:wrap; gap:8px; margin:6px 0 10px; }
+  .chip{
+    font-size:13px; color:#556070;
+    background:#eef1f5; padding:6px 10px; border-radius:999px;
+  }
+  
+
+  .field{ position:relative; display:block; margin-top:6px; }
+  .input{
+    width:100%; padding:12px 40px 12px 12px; border-radius:12px;
+    border:1px solid var(--border); background:var(--muted); outline:none;
+    font-size:16px;
+  }
+  .help{
+    position:absolute; right:10px; top:50%; transform:translateY(-50%);
+    width:26px; height:26px; border-radius:50%; border:1px solid var(--border);
+    display:grid; place-items:center; background:#fff; color:#6b7280; font-weight:700;
+  }
+  
+
+  .section{ margin-top:10px; }
+  .days{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:12px;
+    margin:10px 0 8px;
+  }
+  .day{ display:flex; align-items:center; gap:8px; color:var(--gray-900); }
+  .day input{ width:16px; height:16px }
+  
+
+  .time-readout{ color:#6b7280; text-align:center; font-size:14px; margin:6px 0 12px }
+  .range__track{
+    position:relative; height:16px; border-radius:999px; background:#e5e7eb;
+  }
+  .range__fill{
+    position:absolute; left:10%; right:6%; top:0; bottom:0;
+    background:var(--penn-blue); border-radius:999px;
+  }
+  .thumb{
+    position:absolute; top:50%; transform:translateY(-50%);
+    width:18px; height:18px; border-radius:50%; background:#fff; border:2px solid var(--penn-blue);
+  }
+  .thumb--left{ left:10% }
+  .thumb--right{ right:6% }
+  
+
+  .btn-filter{
+    width:100%; margin-top:16px; padding:12px 14px;
+    border:1px dashed rgba(0,0,0,.22); border-radius:12px;
+    background:#fff; color:#616977;
+    display:flex; align-items:center; justify-content:center; gap:8px;
+    font-weight:500;
+  }
+  .btn-filter:focus{ outline:none }
+  .btn-filter:focus-visible{ outline:2px solid var(--penn-blue); outline-offset:2px }
+  
+  .icon-filter{
+    width:14px; height:14px; border:2px solid currentColor; border-radius:3px;
+    box-shadow:8px 0 0 -6px currentColor inset; 
+  }
+  .chev{ margin-left:6px }
+  
